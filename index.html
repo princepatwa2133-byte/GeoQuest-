@@ -1,0 +1,360 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071522">
+
+    <title>GeoQuest | Test Your World Knowledge</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <a href="#" class="logo">
+            <span class="logo-icon">🌍</span>
+            GEO<span>QUEST</span>
+        </a>
+
+        <div class="nav-label">
+            THE WORLD IS YOURS
+        </div>
+    </nav>
+
+
+    <!-- HOME SECTION -->
+    <main>
+
+        <section class="hero" id="home">
+
+            <div class="hero-content">
+
+                <div class="eyebrow">
+                    ✦ CHALLENGE YOUR KNOWLEDGE
+                </div>
+
+                <h1>
+                    How Well Do You
+                    <span>Know Our World?</span>
+                </h1>
+
+                <p>
+                    Discover countries, recognise flags, explore
+                    capitals and test your geographical knowledge.
+                </p>
+
+                <a href="#play" class="main-btn">
+                    Start Your Quest <span>→</span>
+                </a>
+
+                <div class="hero-details">
+                    <span>🌎 World Geography</span>
+                    <span>⚡ 25 Questions</span>
+                    <span>🏆 Earn Your Rank</span>
+                </div>
+
+            </div>
+
+            <div class="hero-art">
+                <div class="globe-circle">
+                    🌐
+                </div>
+
+                <div class="floating-card card-one">
+                    🏳️ Flags
+                </div>
+
+                <div class="floating-card card-two">
+                    🗺️ Countries
+                </div>
+
+                <div class="floating-card card-three">
+                    🏆 Challenge
+                </div>
+            </div>
+
+        </section>
+
+
+        <!-- QUIZ SETUP -->
+        <section class="play-section" id="play">
+
+            <div class="section-heading">
+                <span class="section-tag">YOUR ADVENTURE STARTS HERE</span>
+                <h2>Choose Your Quest</h2>
+                <p>Select a category and difficulty to begin.</p>
+            </div>
+
+
+            <!-- CATEGORIES -->
+            <div class="selection-block">
+
+                <h3>01. Choose Category</h3>
+
+                <div class="category-grid">
+
+                    <button class="category-card selected"
+                        data-category="all">
+                        <span class="category-icon">🌍</span>
+                        <strong>Mixed World</strong>
+                        <small>Everything combined</small>
+                    </button>
+
+                    <button class="category-card"
+                        data-category="flags">
+                        <span class="category-icon">🏳️</span>
+                        <strong>World Flags</strong>
+                        <small>Recognise the flags</small>
+                    </button>
+
+                    <button class="category-card"
+                        data-category="capitals">
+                        <span class="category-icon">🏙️</span>
+                        <strong>Capital Cities</strong>
+                        <small>Know the capitals</small>
+                    </button>
+
+                    <button class="category-card"
+                        data-category="specialities">
+                        <span class="category-icon">✨</span>
+                        <strong>Country Facts</strong>
+                        <small>Discover the unique</small>
+                    </button>
+
+                    <button class="category-card"
+                        data-category="landmarks">
+                        <span class="category-icon">🏛️</span>
+                        <strong>Landmarks</strong>
+                        <small>Famous places</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- DIFFICULTY -->
+            <div class="selection-block">
+
+                <h3>02. Select Difficulty</h3>
+
+                <div class="difficulty-grid">
+
+                    <button class="difficulty-btn selected"
+                        data-difficulty="easy">
+                        <span>🟢</span>
+                        <strong>Easy</strong>
+                        <small>Explorer</small>
+                    </button>
+
+                    <button class="difficulty-btn"
+                        data-difficulty="medium">
+                        <span>🟡</span>
+                        <strong>Medium</strong>
+                        <small>Adventurer</small>
+                    </button>
+
+                    <button class="difficulty-btn"
+                        data-difficulty="hard">
+                        <span>🔴</span>
+                        <strong>Hard</strong>
+                        <small>Expert</small>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <button id="start-btn" class="start-btn">
+                START 25 QUESTION QUIZ <span>→</span>
+            </button>
+
+            <p class="setup-note">
+                25 questions · Multiple choice · Performance report
+            </p>
+
+        </section>
+
+
+        <!-- QUIZ SCREEN -->
+        <section id="quiz-section" class="quiz-section hidden">
+
+            <div class="quiz-top">
+
+                <button id="exit-btn" class="exit-btn">
+                    ← Exit Quiz
+                </button>
+
+                <span id="quiz-level" class="quiz-level">
+                    EASY MODE
+                </span>
+
+            </div>
+
+
+            <div class="quiz-card">
+
+                <div class="quiz-info">
+
+                    <span id="question-number">
+                        Question 1 / 25
+                    </span>
+
+                    <span id="score">
+                        Score: 0
+                    </span>
+
+                </div>
+
+
+                <div class="progress-track">
+                    <div id="progress-fill" class="progress-fill"></div>
+                </div>
+
+
+                <div class="question-area">
+
+                    <span class="question-label">
+                        YOUR QUESTION
+                    </span>
+
+                    <h2 id="question-text">
+                        Your question will appear here.
+                    </h2>
+
+                </div>
+
+
+                <div id="answer-grid" class="answer-grid">
+
+                    <!-- JavaScript adds answer buttons here -->
+
+                </div>
+
+
+                <p id="feedback" class="feedback"></p>
+
+
+                <button id="next-btn" class="next-btn hidden">
+                    Next Question →
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- RESULT SCREEN -->
+        <section id="result-section" class="result-section hidden">
+
+            <div class="result-card">
+
+                <span class="result-icon">🏆</span>
+
+                <span class="section-tag">
+                    QUEST COMPLETED
+                </span>
+
+                <h2 id="result-title">
+                    Great Job!
+                </h2>
+
+                <p id="result-message">
+                    Your journey has been completed.
+                </p>
+
+
+                <div class="final-score">
+                    <span>YOUR FINAL SCORE</span>
+                    <strong id="final-score">0</strong>
+                    <small>POINTS</small>
+                </div>
+
+
+                <div class="result-stats">
+
+                    <div class="stat-box">
+                        <strong id="correct-count">0</strong>
+                        <span>Correct</span>
+                    </div>
+
+                    <div class="stat-box">
+                        <strong id="wrong-count">0</strong>
+                        <span>Incorrect</span>
+                    </div>
+
+                    <div class="stat-box">
+                        <strong id="accuracy">0%</strong>
+                        <span>Accuracy</span>
+                    </div>
+
+                </div>
+
+
+                <!-- PERFORMANCE REPORT -->
+                <div id="category-performance"
+                    class="category-performance">
+
+                </div>
+
+
+                <!-- PERSONAL BEST -->
+                <div class="personal-best">
+
+                    <span>🏅 YOUR PERSONAL BEST</span>
+
+                    <strong id="personal-best">0</strong>
+
+                </div>
+
+
+                <div class="result-buttons">
+
+                    <button id="play-again-btn" class="start-btn">
+                        Play Again ↻
+                    </button>
+
+                    <button id="home-btn" class="home-btn">
+                        Back to Home
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+
+        <div class="footer-logo">
+            🌍 GEOQUEST
+        </div>
+
+        <p>
+            Learn the world. Challenge yourself. Become an explorer.
+        </p>
+
+        <span>© 2026 GeoQuest | Made for curious minds.</span>
+
+    </footer>
+
+
+    <!-- JAVASCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
+
